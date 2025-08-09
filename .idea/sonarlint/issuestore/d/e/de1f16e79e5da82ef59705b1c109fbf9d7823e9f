@@ -1,0 +1,17 @@
+
+d
+java:S1659"GDeclare "prevButton" and all following declarations on a separate line.(רך­ן8ַ¦שÊא1
+v
+java:S1450"YRemove the "nextButton" field and declare it as a local variable in the relevant methods.(רך­ן8ָ¦שÊא1
+v
+java:S1450"YRemove the "openButton" field and declare it as a local variable in the relevant methods.(רך­ן8ָ¦שÊא1
+v
+java:S1450"YRemove the "prevButton" field and declare it as a local variable in the relevant methods.(רך­ן8ָ¦שÊא1
+v
+java:S1450"YRemove the "saveButton" field and declare it as a local variable in the relevant methods.(רך­ן8ָ¦שÊא1
+L
+java:S1948"*Make "document" transient or serializable.(ף¼¢¢רÿÿÿÿ8ֹ¦שÊא1
+k
+java:S3252"IUse static access with "javax.swing.WindowConstants" for "EXIT_ON_CLOSE".(ױû»צ‏ÿÿÿÿ8ּ¦שÊא1
+^
+java:S3252 "AUse static access with "javax.swing.SwingConstants" for "CENTER".(־ֶÙױ8ּ¦שÊא1
